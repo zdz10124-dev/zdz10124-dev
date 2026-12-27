@@ -517,6 +517,10 @@ MOTION = """
 
 def render():
     global left, right
+    # The browser may not forward motion preferences to embedded SVGs.
+    # <picture> in the README can select a truly static file instead.
+    still = OUT / 'still'
+    still.mkdir(exist_ok=True)
     for name, left, right, title in (
         ('arcade', 0, 108, 'Astra 游戏厅'),
         ('fishing', 108, 216, '钓到月亮'),
@@ -535,6 +539,8 @@ def render():
                f'<title>{title}</title>\n<style>{MOTION}</style>\n'
                + '\n'.join(layers) + '\n</svg>\n')
         (OUT / (name + '.svg')).write_text(svg, encoding='utf-8', newline='\n')
+        static = svg.replace(f'<style>{MOTION}</style>\n', '')
+        (still / (name + '.svg')).write_text(static, encoding='utf-8', newline='\n')
 
 
 if __name__ == '__main__':
