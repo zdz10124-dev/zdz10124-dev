@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>框选截图</title>
+  <path fill="#241b43" d="M3 3h17v2h2v12h-2v2h-3v1h1v2h-5v-3H3v-2H1V5h2Z"/>
+  <path fill="#7866c7" d="M3 5h17v12H3Z"/>
+  <path fill="#ac95f4" d="M3 5h16v1H4v10H3Z"/>
+  <path fill="#f9e5cf" d="M5 7h6v1H5Zm0 3h4v1H5Zm0 3h3v1H5Z"/>
+  <path fill="#d4f0fc" d="M14 7h4v3h-1V8h-3Z"/>
+  <path fill="#241b43" d="M10 9h2v1h2v1h2v1h2v1h2v1h2v3h-4v1h1v2h1v2h-5v-2h-1v-2h-1v1h-1v1h-2Z"/>
+  <path fill="#ffcc64" d="M11 11h2v1h2v1h2v1h2v1h-3v2h1v2h1v2h-2v-2h-1v-2h-1v-2h-1v1h-1v1h-1Z"/>
+  <path fill="#fff5c1" d="M11 11h2v1h-1v3h-1Z"/>
+</svg>

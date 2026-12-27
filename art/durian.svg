@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>榴莲</title>
+  <path fill="#261d42" d="M12 2h4v2h-1v2h3v2h3v4h2v5h-2v3h-3v2H9v-1H5v-2H2v-4H1v-4h2V8h2V6h4v1h2V4h1Z"/>
+  <path fill="#ef9062" d="M13 3h2v1h-1v3h-2V5h1Z"/>
+  <path fill="#538457" d="M4 10h2V7h2v2h2V8h4v2h3v2h2v5h-3v3H8v-1H5v-2H3v-3H2v-2h2Z"/>
+  <path fill="#a2cd56" d="M4 10h2V7h2v3h4V8h2v2h-1v4h-2v-2H9v4H7v-2H5v3H4v-3H2v-2h2Zm2 7h2v2H6Z"/>
+  <path fill="#e2ed70" d="M6 8h1v2H6Zm-2 3h2v2H4Zm4-1h2v2H8Z"/>
+  <path fill="#355747" d="M10 14h2v4h-2v1H8v-3h2Zm-4-3h1v2H6Z"/>
+  <path fill="#ffe3a2" d="M16 7h1v2h3v3h1v5h-1v2h-3v2h-6v-1H9v-2h2v-4h1v-3h2V9h2Z"/>
+  <path fill="#ef9040" d="M16 10h2v1h1v2h1v3h-2v2h-2v1h-5v-2h1v-3h2v-2h2Z"/>
+  <path fill="#ffce46" d="M16 10h2v2h1v2h-2v2h-2v2h-3v-3h2v-3h2Z"/>
+  <path fill="#fff8c4" d="M16 10h2v2h-2Zm-2 2h2v2h-2Z"/>
+</svg>

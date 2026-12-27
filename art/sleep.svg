@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>晚安</title>
+  <path fill="#241b43" d="M9 2h4v3h-2v2h-1v5h2v2h3v1h4v-2h3v4h-2v2h-2v2h-3v1H8v-1H5v-2H3v-3H2V9h1V6h2V4h4Z"/>
+  <path fill="#f19a49" d="M9 3h3v1h-2v2H9v7h2v2h3v1h6v1h-1v1h-2v2h-2v1H8v-1H6v-2H4v-2H3V9h1V7h2V5h3Z"/>
+  <path fill="#ffda68" d="M9 3h3v1h-2v2H9v7h2v2h3v1h4v1h-2v1h-3v1H8v-1H6v-2H4V9h1V7h2V5h2Z"/>
+  <path fill="#fff9c4" d="M6 7h1v2H6ZM5 9h1v4H5Z"/>
+  <path fill="#633d65" d="M7 12h1v1H7Zm1 1h2v1H8Z"/>
+  <path fill="#b4649c" d="M15 2h7v2h-1v1h-1v1h-1v1h-1v1h4v2h-7V8h1V7h1V6h1V5h1V4h-4Z"/>
+</svg>

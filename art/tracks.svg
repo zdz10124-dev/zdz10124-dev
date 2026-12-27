@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>粒子径迹</title>
+  <path fill="#241b43" d="M8 2h8v1h3v2h2v3h1v8h-1v3h-2v2h-3v1H8v-1H5v-2H3v-3H2V8h1V5h2V3h3Z"/>
+  <path fill="#5799d5" d="M8 3h8v1h3v2h1v2h1v8h-1v2h-2v2h-2v1H8v-1H6v-2H4v-2H3V8h1V6h2V4h2Z"/>
+  <path fill="#384478" d="M9 5h6v1h3v3h1v6h-1v3h-3v1H9v-1H6v-3H5V9h1V6h3Z"/>
+  <path fill="#8ef3e2" d="M8 3h7v1H8ZM4 6h2v2H4Zm5 1h6v1H9ZM7 9h1v6H7Zm9 0h1v6h-1Zm-7 7h6v1H9Zm7 3h2v1h-2Zm3-4h2v1h-2Z"/>
+  <path fill="#eb5086" d="M1 13h3v1h8v-1h3v-2h3V9h2V7h3v3h-2v2h-2v2h-3v2H4v-1H1Z"/>
+  <path fill="#ffb061" d="M1 6h3v1h3v1h3v2h2v2h2v3h1v3h1v4h-2v-4h-1v-3h-2v-3H9v-2H6V9H3V8H1Z"/>
+  <path fill="#fff1a5" d="M11 9h2v2h2v2h-2v2h-2v-2H9v-2h2ZM2 6h2v1H2Z"/>
+  <path fill="#fffdeb" d="M11 11h2v2h-2Z"/>
+</svg>
