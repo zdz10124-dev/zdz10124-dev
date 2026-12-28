@@ -24,7 +24,7 @@
 <summary>GitHub 统计与贡献动画</summary>
 
 <!-- STATS-START -->
-<p align="center"><strong>15</strong> 公开仓库 · <strong>7</strong> Public Stars · <strong>60</strong> 过去一年 Commits · <strong>7</strong> 合并 PR · <strong>3</strong> Followers</p>
+<p align="center"><strong>15</strong> 公开仓库 · <strong>7</strong> Public Stars · <strong>68</strong> 过去一年 Commits · <strong>7</strong> 合并 PR · <strong>3</strong> Followers</p>
 <p align="center"><sub>GitHub Actions 每周自动更新</sub></p>
 <!-- STATS-END -->
 
